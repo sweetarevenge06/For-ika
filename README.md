@@ -51,7 +51,7 @@ padding:12px 22px;font:14px Arial,sans-serif}
     <p>Terima kasih untuk semua kenangan dan waktu yang pernah kita lalui.</p>
     <p>Doaku, semoga kamu dan Kekey selalu bahagia, terus menjadi lebih baik, dan semua mimpi-mimpi kamu bisa terwujud.</p>
     <p>Semoga jika suatu hari kita ditakdirkan bersama kembali, kita sudah menjadi versi terbaik dari diri kita masing-masing.</p>
-    <p class="amen">Semoga kamu baik-baik saja. 🤍</p>
+    <p class="amen">Jaga diri baik-baik, ya. 🤍</p>
   </article>
   <section class="music">
     <div class="note">♫</div>
