@@ -47,7 +47,7 @@ padding:12px 22px;font:14px Arial,sans-serif}
   <div class="tagline">Dulu bersama, sekarang berbeda. Eaaa... #gagaga</div>
   <hr>
   <article class="message">
-    <p>Aku pernah berjanji memberikanmu bunga di hari ini. Mungkin sekarang keadaan kita sudah berbeda, tetapi aku tidak ingin melupakan hal kecil yang pernah menjadi bagian dari cerita kita.</p>
+    <p>Aku pernah berjanji memberikanmu bunga di tanggal ini. Mungkin sekarang keadaan kita sudah berbeda, tetapi aku tidak ingin melupakan hal kecil yang pernah menjadi bagian dari cerita kita.</p>
     <p>Terima kasih untuk semua kenangan dan waktu yang pernah kita lalui.</p>
     <p>Doaku, semoga kamu dan Kekey selalu bahagia, terus menjadi lebih baik, dan semua mimpi-mimpi kamu bisa terwujud.</p>
     <p>Semoga jika suatu hari kita ditakdirkan bersama kembali, kita sudah menjadi versi terbaik dari diri kita masing-masing.</p>
@@ -55,8 +55,8 @@ padding:12px 22px;font:14px Arial,sans-serif}
   </article>
   <section class="music">
     <div class="note">♫</div>
-    <h3>The Way Life Goes</h3>
-    <p>Lil Uzi Vert</p>
+    <h3>Monokrom</h3>
+    <p>Tulus</p>
     <a class="button" href="https://open.spotify.com/search/The%20Way%20Life%20Goes%20Lil%20Uzi%20Vert" target="_blank" rel="noopener">Putar lagu</a>
   </section>
   <footer class="footer">
